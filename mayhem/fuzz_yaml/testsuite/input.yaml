@@ -1,0 +1,7 @@
+
+            array1: &array1_alias
+              [
+                 <: *array1_alias,
+                 foo
+              ]
+            

@@ -1,0 +1,20 @@
+Begin basic_logic
+; Comment
+short one
+short two
+
+set one to two
+
+if ( one == two )
+    set one to 1
+elseif ( two == 1 )
+    set one to 2
+else
+    set one to 3
+endif
+
+while ( one < two )
+    set one to ( one + 1 )
+endwhile
+
+End

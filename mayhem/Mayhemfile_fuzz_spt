@@ -1,0 +1,7 @@
+project: savantenvs/openmw
+target: fuzz_spt
+duration: 1200
+cmds:
+  - cmd: /mayhem/fuzz_spt
+    libfuzzer: true
+    timeout: 10

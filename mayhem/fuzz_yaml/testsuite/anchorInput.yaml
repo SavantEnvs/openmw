@@ -1,0 +1,8 @@
+---
+            x:
+            - Name1
+            # Following node labeled as "a"
+            - &a Value1
+            y:
+            - *a # Subsequent occurrence
+            - Name2

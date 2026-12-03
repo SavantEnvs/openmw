@@ -1,0 +1,6 @@
+Begin issue685
+
+Choice: "Sicher. Hier, nehmt." 1 "Nein, ich denke nicht. Tut mir Leid." 2
+StartScript GetPCGold
+
+End
