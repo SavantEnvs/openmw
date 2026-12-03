@@ -1,0 +1,8 @@
+Begin issue694
+
+float timer
+
+if ( timer < .1 )
+endif
+
+End

@@ -1,0 +1,7 @@
+Begin scripting_once_again
+
+player -> addSpell "fire_bite", 645
+
+PositionCell "Rabenfels, Taverne" 4480.000 3968.000 15820.000 0
+
+End

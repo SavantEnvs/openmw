@@ -1,0 +1,11 @@
+Begin issue1430
+
+short var
+If ( menumode == 1 )
+    Player->AddItem "fur_boots", 1
+    Player->Equip "iron battle axe", 1
+    player->addspell "fire bite", 645
+    player->additem "ring_keley", 1,
+endif
+
+End

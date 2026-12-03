@@ -1,0 +1,10 @@
+project: savantenvs/openmw
+target: fuzz_navmeshdb
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_navmeshdb/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_navmeshdb
+    libfuzzer: true
+    timeout: 10

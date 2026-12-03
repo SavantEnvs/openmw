@@ -1,0 +1,10 @@
+project: savantenvs/openmw
+target: fuzz_l10n
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_l10n/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_l10n
+    libfuzzer: true
+    timeout: 10

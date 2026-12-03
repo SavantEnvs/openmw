@@ -1,0 +1,8 @@
+
+            ? - String1
+              - String2
+            : - 1
+
+            ? [ String3,
+                String4 ]
+            : [ 2, 3, 4 ]

@@ -1,0 +1,5 @@
+
+            string: 'str' # String value
+            integer: 65 # Integer value
+            float: 0.278 # Float value
+            bool: false # Boolean value

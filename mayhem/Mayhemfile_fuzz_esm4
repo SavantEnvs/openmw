@@ -1,0 +1,10 @@
+project: savantenvs/openmw
+target: fuzz_esm4
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_esm4/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_esm4
+    libfuzzer: true
+    timeout: 10
